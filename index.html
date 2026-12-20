@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indoor Asset Locator · Kenanga General Hospital (demo)</title>
+  <meta name="description" content="ArcGIS Indoors-style use case for Indonesia: locate and monitor medical equipment across hospital floors." />
+  <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/dark/main.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1>Indoor Asset Locator</h1>
+        <p>Kenanga General Hospital · Jakarta <span class="tag">fictional demo</span></p>
+      </div>
+    </div>
+    <div class="clock" id="clock" title="Simulated clock">--:--</div>
+    <nav class="links">
+      <a id="agolLink" href="#" target="_blank" rel="noopener" hidden>ArcGIS Online map</a>
+      <a href="https://github.com/knlathifah/indoors-asset-locator" target="_blank" rel="noopener">GitHub</a>
+      <button id="aboutBtn" class="ghost">About</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="panel left">
+      <section class="kpis" id="kpis"></section>
+
+      <section class="block">
+        <h2>Find nearest available</h2>
+        <label class="field">
+          <span>I am at</span>
+          <select id="startSel"></select>
+        </label>
+        <div class="row">
+          <select id="needType" aria-label="Equipment type"></select>
+          <button id="nearestBtn" class="primary">Locate</button>
+        </div>
+        <p class="hint" id="nearestMsg"></p>
+      </section>
+
+      <section class="block grow">
+        <div class="listhead">
+          <h2>Assets <span id="count" class="muted"></span></h2>
+        </div>
+        <input id="search" type="search" placeholder="Search ID, name, BLE tag, room…" />
+        <div class="chips" id="statusChips"></div>
+        <select id="typeFilter" aria-label="Filter by type"></select>
+        <ul class="list" id="assetList"></ul>
+      </section>
+    </aside>
+
+    <section class="mapwrap">
+      <div id="viewDiv"></div>
+      <div class="floors" id="floors" aria-label="Floor selector"></div>
+      <div class="legend" id="legend"></div>
+      <div class="routebar" id="routebar" hidden></div>
+    </section>
+
+    <aside class="panel right">
+      <section class="block" id="detail">
+        <p class="muted">Select an asset on the map or in the list.</p>
+      </section>
+      <section class="block grow">
+        <h2>Alerts <span id="alertCount" class="muted"></span></h2>
+        <ul class="list alerts" id="alerts"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <dialog id="about">
+    <h2>About this demo</h2>
+    <p>A <b>Locate and monitor assets</b> use case modelled on ArcGIS Indoors, set in a fictional Jakarta hospital.
+      Biomedical (IPSRS) staff and nurses find medical equipment on a floor-aware map, see status, calibration and
+      BLE-tag health, and get indoor directions to it.</p>
+    <ul>
+      <li>Data follows the ArcGIS Indoors information model: Facilities → Levels → Units, plus Assets and Work Orders.</li>
+      <li>Asset positions refresh from a simulated BLE/RTLS feed every few seconds.</li>
+      <li>Work orders you create here live only in this browser session.</li>
+      <li>All names, assets and the building are invented. The location in Jakarta is illustrative only.</li>
+    </ul>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+
+  <script src="https://js.arcgis.com/4.34/"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

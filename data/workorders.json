@@ -1,0 +1,312 @@
+[
+ {
+  "WO_ID": "WO-2612-0001",
+  "ASSET_ID": "KGH-INF-005",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "Critical",
+  "STATUS": "Open",
+  "CREATED": "2026-12-19T01:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Infusion Pump failed function test; awaiting spare part"
+ },
+ {
+  "WO_ID": "WO-2612-0002",
+  "ASSET_ID": "KGH-INF-007",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-19T09:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-11-27"
+ },
+ {
+  "WO_ID": "WO-2612-0003",
+  "ASSET_ID": "KGH-INF-010",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-14T01:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-11-25"
+ },
+ {
+  "WO_ID": "WO-2612-0004",
+  "ASSET_ID": "KGH-INF-013",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "Critical",
+  "STATUS": "Open",
+  "CREATED": "2026-12-14T14:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Infusion Pump failed function test; awaiting spare part"
+ },
+ {
+  "WO_ID": "WO-2612-0005",
+  "ASSET_ID": "KGH-SYR-009",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-15T01:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 1",
+  "DESCRIPTION": "Calibration overdue on 2026-11-15"
+ },
+ {
+  "WO_ID": "WO-2612-0006",
+  "ASSET_ID": "KGH-SYR-010",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-17T02:00:00+07:00",
+  "ASSIGNED_TO": "Kepala IPSRS",
+  "DESCRIPTION": "Syringe Pump error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0007",
+  "ASSET_ID": "KGH-VEN-001",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "Critical",
+  "STATUS": "Open",
+  "CREATED": "2026-12-13T00:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Ventilator failed function test; awaiting spare part"
+ },
+ {
+  "WO_ID": "WO-2612-0008",
+  "ASSET_ID": "KGH-VEN-003",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-14T16:00:00+07:00",
+  "ASSIGNED_TO": "Vendor Kalibrasi",
+  "DESCRIPTION": "Calibration overdue on 2026-07-07"
+ },
+ {
+  "WO_ID": "WO-2612-0009",
+  "ASSET_ID": "KGH-VEN-004",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-15T03:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-07-25"
+ },
+ {
+  "WO_ID": "WO-2612-0010",
+  "ASSET_ID": "KGH-VEN-005",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-13T10:00:00+07:00",
+  "ASSIGNED_TO": "Vendor Kalibrasi",
+  "DESCRIPTION": "Calibration overdue on 2026-06-26"
+ },
+ {
+  "WO_ID": "WO-2612-0011",
+  "ASSET_ID": "KGH-VEN-007",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-12T20:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-09-12"
+ },
+ {
+  "WO_ID": "WO-2612-0012",
+  "ASSET_ID": "KGH-VEN-008",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-18T06:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-09-30"
+ },
+ {
+  "WO_ID": "WO-2612-0013",
+  "ASSET_ID": "KGH-MON-001",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-16T00:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-10-27"
+ },
+ {
+  "WO_ID": "WO-2612-0014",
+  "ASSET_ID": "KGH-MON-002",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-16T01:00:00+07:00",
+  "ASSIGNED_TO": "Vendor Kalibrasi",
+  "DESCRIPTION": "Patient Monitor error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0015",
+  "ASSET_ID": "KGH-MON-005",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-16T09:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Patient Monitor error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0016",
+  "ASSET_ID": "KGH-MON-005",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-15T16:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-12-08"
+ },
+ {
+  "WO_ID": "WO-2612-0017",
+  "ASSET_ID": "KGH-MON-008",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-18T05:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-11-11"
+ },
+ {
+  "WO_ID": "WO-2612-0018",
+  "ASSET_ID": "KGH-MON-009",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-19T03:00:00+07:00",
+  "ASSIGNED_TO": "Vendor Kalibrasi",
+  "DESCRIPTION": "Patient Monitor error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0019",
+  "ASSET_ID": "KGH-MON-011",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-15T15:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 1",
+  "DESCRIPTION": "Patient Monitor error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0020",
+  "ASSET_ID": "KGH-DEF-003",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-13T11:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-09-30"
+ },
+ {
+  "WO_ID": "WO-2612-0021",
+  "ASSET_ID": "KGH-DEF-004",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-13T04:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-05-15"
+ },
+ {
+  "WO_ID": "WO-2612-0022",
+  "ASSET_ID": "KGH-DEF-005",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-17T00:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-05-26"
+ },
+ {
+  "WO_ID": "WO-2612-0023",
+  "ASSET_ID": "KGH-DEF-006",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "Medium",
+  "STATUS": "Open",
+  "CREATED": "2026-12-15T20:00:00+07:00",
+  "ASSIGNED_TO": "Kepala IPSRS",
+  "DESCRIPTION": "Calibration due on 2027-01-02"
+ },
+ {
+  "WO_ID": "WO-2612-0024",
+  "ASSET_ID": "KGH-USG-002",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-14T14:00:00+07:00",
+  "ASSIGNED_TO": "Kepala IPSRS",
+  "DESCRIPTION": "Portable Ultrasound error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0025",
+  "ASSET_ID": "KGH-SUC-001",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "Critical",
+  "STATUS": "Open",
+  "CREATED": "2026-12-14T10:00:00+07:00",
+  "ASSIGNED_TO": "Vendor Kalibrasi",
+  "DESCRIPTION": "Suction Pump failed function test; awaiting spare part"
+ },
+ {
+  "WO_ID": "WO-2612-0026",
+  "ASSET_ID": "KGH-SUC-002",
+  "WO_TYPE": "Calibration",
+  "PRIORITY": "High",
+  "STATUS": "Open",
+  "CREATED": "2026-12-17T21:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Calibration overdue on 2026-11-03"
+ },
+ {
+  "WO_ID": "WO-2612-0027",
+  "ASSET_ID": "KGH-SUC-003",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "Critical",
+  "STATUS": "Open",
+  "CREATED": "2026-12-17T19:00:00+07:00",
+  "ASSIGNED_TO": "Kepala IPSRS",
+  "DESCRIPTION": "Suction Pump failed function test; awaiting spare part"
+ },
+ {
+  "WO_ID": "WO-2612-0028",
+  "ASSET_ID": "KGH-SUC-004",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-20T07:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Suction Pump error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0029",
+  "ASSET_ID": "KGH-BRK-001",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-14T20:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 1",
+  "DESCRIPTION": "Stretcher error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0030",
+  "ASSET_ID": "KGH-BRK-002",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-13T15:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 2",
+  "DESCRIPTION": "Stretcher error alarm reported by ward; under repair at IPSRS"
+ },
+ {
+  "WO_ID": "WO-2612-0031",
+  "ASSET_ID": "KGH-BRK-007",
+  "WO_TYPE": "Corrective",
+  "PRIORITY": "High",
+  "STATUS": "In Progress",
+  "CREATED": "2026-12-15T14:00:00+07:00",
+  "ASSIGNED_TO": "Teknisi Elektromedis 1",
+  "DESCRIPTION": "Stretcher error alarm reported by ward; under repair at IPSRS"
+ }
+]
