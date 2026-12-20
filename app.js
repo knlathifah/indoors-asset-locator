@@ -83,7 +83,7 @@ require([
       buildUI();
       setLevel(state.level);
       const [cx, cy] = toLL(60, 30);
-      view.goTo({ center: [cx, cy], zoom: 19.6 }, { animate: false });
+      view.center = [cx, cy]; view.zoom = 19.6;
       setInterval(tick, 3000);
       setInterval(() => { $("clock").textContent = simNow().toLocaleString("en-GB", { timeZone: "Asia/Jakarta", weekday: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" }) + " WIB"; }, 1000);
     });

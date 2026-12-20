@@ -126,3 +126,4 @@ dialog ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
   .links a { display: none; }
   .clock { display: none; }
 }
+.routebar[hidden], [hidden] { display: none !important; }
