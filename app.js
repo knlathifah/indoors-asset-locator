@@ -1,8 +1,8 @@
 /* Indoor Asset Locator — ArcGIS Indoors "Locate and monitor assets" use case (fictional demo data). */
 require([
   "esri/Map", "esri/views/MapView", "esri/layers/FeatureLayer", "esri/layers/GraphicsLayer",
-  "esri/Graphic", "esri/geometry/Polygon", "esri/geometry/Point", "esri/geometry/Polyline"
-], (Map, MapView, FeatureLayer, GraphicsLayer, Graphic, Polygon, Point, Polyline) => {
+  "esri/Graphic", "esri/geometry/Polygon", "esri/geometry/Point", "esri/geometry/Polyline", "esri/Basemap", "esri/layers/VectorTileLayer"
+], (Map, MapView, FeatureLayer, GraphicsLayer, Graphic, Polygon, Point, Polyline, Basemap, VectorTileLayer) => {
 
   const STATUS = {
     "In Use":         { color: "#4c9aff", label: "In use" },
@@ -56,7 +56,8 @@ require([
   }
 
   // ---------- map ----------
-  const map = new Map({ basemap: "dark-gray-vector" });
+  // base layer only (no reference labels), so street names do not draw over the floor plan
+  const map = new Map({ basemap: new Basemap({ baseLayers: [new VectorTileLayer({ portalItem: { id: "5e9b3685f4c24d8781073dd928ebda50" } })] }) });
   const view = new MapView({
     container: "viewDiv", map, zoom: 19, rotation: 12,
     constraints: { maxZoom: 22, snapToZoom: false },
@@ -83,7 +84,8 @@ require([
       buildUI();
       setLevel(state.level);
       const [cx, cy] = toLL(60, 30);
-      view.center = [cx, cy]; view.zoom = 19.6;
+      view.center = [cx, cy]; view.zoom = 19;
+      view.when(() => view.goTo(footprintLayer.graphics.getItemAt(0).geometry.extent.clone().expand(1.12)).catch(() => {}));
       setInterval(tick, 3000);
       setInterval(() => { $("clock").textContent = simNow().toLocaleString("en-GB", { timeZone: "Asia/Jakarta", weekday: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" }) + " WIB"; }, 1000);
     });
