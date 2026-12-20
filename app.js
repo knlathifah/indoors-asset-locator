@@ -375,7 +375,7 @@ require([
   function findNearest() {
     const type = $("needType").value;
     const cands = state.assets.filter(a => a.ASSET_TYPE === type && a.STATUS === "Available" && !(a.NEXT_CALIBRATION && a.NEXT_CALIBRATION < today()));
-    if (!cands.length) { $("nearestMsg").textContent = `No calibrated ${type.toLowerCase()} is available right now.`; return; }
+    if (!cands.length) { clearRoute(); $("nearestMsg").textContent = `No calibrated ${type.toLowerCase()} is available right now.`; return; }
     const best = cands.map(a => legsTo(state.start, a)).sort((p, q) => p.cost - q.cost)[0];
     const skipped = state.assets.filter(a => a.ASSET_TYPE === type && a.STATUS === "Available").length - cands.length;
     $("nearestMsg").textContent = `${best.to.NAME} in ${best.to.UNIT_NAME} (${levelShort(best.to.LEVEL_ID)}), ${Math.round(best.walk)} m away.` +
